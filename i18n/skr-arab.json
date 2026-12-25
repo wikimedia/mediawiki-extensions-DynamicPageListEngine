@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"dynamicpagelistengine-desc": "[[mw:Special:MyLanguage/Extension:Scribunto|modules]] تے ٻیاں توسیعا کیتے ترتیب تے ودھاوݨ آلے فیچراں نال متحرک صفحہ لسٹاں ݙیو",
+	"dple-tracking-category": "DynamicPageListEngine ورتݨ آلے صفحے",
+	"dple-error-invalid-ns-index": "DynamicPageListEngine غلطی: انڈیکس $1 نال کُئی ناں تھاں کائنی۔",
+	"dple-error-no-criteria": "DynamicPageListEngine غلطی: کُئی چُݨ معیار کائنی ݙسایا ڳیا۔",
+	"dple-error-too-expensive": "DynamicPageListEngine غلطی: $1 جڑے ڈیٹابیس جدولاں جیݙی مہنگی کوئری کرݨ دی کوشش، جیڑھی حد $2 توں ودھ ہے۔",
+	"dple-error-too-many-expensive-functions": "DynamicPageListEngine غلطی: ایں صفحے تے ٻہوں زیادہ مہنگے فنکشن ورتے ڳئے۔"
+}
